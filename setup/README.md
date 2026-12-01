@@ -25,9 +25,7 @@ SYNC_SteamFX/
   SYNC_SteamFX.auf2
   README.md
   LICENSE
-  THIRD_PARTY_NOTICES.md
-  ThirdParty/
-    LICENSE.AviUtl2-SDK.txt
+  COMPONENT_NOTICES.md
 ```
 
 カタログでのインストールは、ZIP をダウンロードして展開した後に `SYNC_SteamFX` フォルダーを一括コピーします。アンインストールは `{pluginsDir}/SYNC_SteamFX` を1工程で削除します。

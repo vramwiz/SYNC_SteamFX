@@ -19,4 +19,4 @@ AviUtl2 を終了し、`C:\ProgramData\aviutl2\Plugin\SYNC_SteamFX\` フォル�
 
 ## ライセンス
 
-本体のソースは GPL-3.0-only です。[ライセンス全文](LICENSE) ・ [共通基盤と SDK のライセンス](THIRD_PARTY_NOTICES.md)
+本体のソースは GPL-3.0-only です。[ライセンス全文](LICENSE) ・ [共通基盤と SDK のライセンス](COMPONENT_NOTICES.md)
